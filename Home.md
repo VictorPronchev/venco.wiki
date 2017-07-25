@@ -18,6 +18,7 @@ _Fig. 2_
 _Fig. 3_
 
 The device has a SD card slot which keeps all sensor data collected during the trip for further analysis.
+
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1493653651/y7i18e2jagzxbsfljnmo.jpg) 
 
 _Fig. 4_
