@@ -3,7 +3,8 @@ The device is equipped with a free slot which allows plugging a wireless module 
 
 Sharing information that may be relevant to other traffic participants can improve traffic flow and safety.
 
-Fig. 1 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1494218795/goisykivrdfi60yzb5fo.jpg)
+![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1494218795/goisykivrdfi60yzb5fo.jpg) Fig. 1 
+
 Venco is made of one or more stackable LED matrices (Fig. 1), ATMEGA32U4 micro-controller board (Fig. 4) which controls the LED screen, reads and transmits data from the sensors and from the ESP8266 module (Fig. 3), a rechargeable battery, and a splitter which houses the wireless module and the multi-sensor MPU9150 (Fig. 2): gyroscope, accelerometer, magnetic field meter, temperature sensor.
 
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1490253947/d0cqb1kgdnlxzlueaoqr.jpg) Fig. 2 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1490254002/llsbyueyqglt1hogqiv1.jpg) Fig. 3
