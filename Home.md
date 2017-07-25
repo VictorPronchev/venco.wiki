@@ -12,13 +12,16 @@ Venco is made of one or more stackable LED matrices (Fig. 1), ATMEGA32U4 micro-
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1490253947/d0cqb1kgdnlxzlueaoqr.jpg) 
 
 _Fig. 2_ 
+
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1490254002/llsbyueyqglt1hogqiv1.jpg) 
 
 _Fig. 3_
+
 The device has a SD card slot which keeps all sensor data collected during the trip for further analysis.
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1493653651/y7i18e2jagzxbsfljnmo.jpg) 
 
 _Fig. 4_
+
 Venco has been developed using an innovative topology (Topology 1). It is a combination of familiar elements applied in a way which upgrades their established functions into an original product for enhanced information exchange.
 
 ![](https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1490254136/hzurifueb6c8kvpemno6.png)
